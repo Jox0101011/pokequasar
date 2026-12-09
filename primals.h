@@ -1,6 +1,8 @@
 #ifndef _PRIMAL_H
+#define _PRIMAL_H
+
 #include <stdint.h>
 
-// ...
+/* ... */
 
-#undef // _PRIMAL_H
+#endif /* _PRIMAL_H */

@@ -1,4 +1,5 @@
 #ifndef _POKETYPES_H
+#define _POKETYPES_H
 
 namespace quasar {
     namespace pokedex {
@@ -13,4 +14,4 @@ namespace quasar {
     }
 }
 
-#endif // _POKETYPES_H
+#endif /* _POKETYPES_H
