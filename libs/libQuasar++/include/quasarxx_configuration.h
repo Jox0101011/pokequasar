@@ -1,0 +1,9 @@
+#ifndef __QUASARXX_CONFIGURATION_H
+#define __QUASARXX_CONFIGURATION_H
+
+#define __QUASARXX__ 1
+#define __QUASARXX_MAJOR__ 0
+#define __QUASARXX_MINOR__ 1
+#define __QUASARXX_SUBLEVEL__ 0
+
+#endif /* __QUASARXX_CONFIGURATION_H */
